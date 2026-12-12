@@ -1,3 +1,5 @@
+> 镜像自 [seanhowarthdev/Roam-Control](https://github.com/seanhowarthdev/Roam-Control)，原仓库更新由 GitHub Actions 自动同步。
+
 > [!IMPORTANT]
 > **Distribution update - 25 November 2026**
 >
